@@ -25,6 +25,9 @@ Along the way you'll see FortiGate's default behavior in action: anything you ha
 
 You need a workload to protect. This small Ubuntu VM plays the role of Redwood's application server. You place it in the **private** subnet with **no public IP**, so it has no direct connection to the Internet. Its only path in or out is the private route table from Lab 2, which sends everything to FortiGate's `port2`. You also give it a fixed IP, `10.100.2.10`, because FortiGate's address object and VIPs will point at that address.
 
+> [!NOTE]
+>  Make sure that you are working in the **Canada Central** region! When you create a new resource on AWS, the AWS Console will bring you back to your default region.
+
 1. **Start the launch wizard:**
    - Open the EC2 console. In the left navigation pane, choose **Instances**.
    - Choose **Launch instances**.
